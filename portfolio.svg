@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <rect width="256" height="256" rx="60" fill="#242938" />
+  <g stroke="#38BDF8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="68" />
+    <ellipse cx="128" cy="128" rx="32" ry="68" />
+    <line x1="60" y1="128" x2="196" y2="128" />
+    <path d="M 72 92 Q 128 106 184 92" />
+    <path d="M 72 164 Q 128 150 184 164" />
+  </g>
+</svg>
